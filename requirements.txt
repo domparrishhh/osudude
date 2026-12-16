@@ -1,0 +1,3 @@
+numpy==2.5.5
+requests==2.34.2
+rosu-pp-py==4.0.2

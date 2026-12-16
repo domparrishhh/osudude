@@ -1,0 +1,28 @@
+{
+  "r083": {
+    "arch": "gru_mdn",
+    "hparams": {
+      "d_model": 384,
+      "layers": 3,
+      "n_mix": 8,
+      "dropout": 0.1
+    },
+    "temperature": 0.45,
+    "key_change_weight": 4.0,
+    "focus": "personal",
+    "status": "champion"
+  },
+  "r102": {
+    "arch": "gru_mdn",
+    "hparams": {
+      "d_model": 384,
+      "layers": 3,
+      "n_mix": 8,
+      "dropout": 0.1
+    },
+    "temperature": 0.45,
+    "key_change_weight": 4.0,
+    "focus": "personal",
+    "status": "rejected"
+  }
+}
